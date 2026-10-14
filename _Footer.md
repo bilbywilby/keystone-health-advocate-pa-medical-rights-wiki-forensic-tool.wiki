@@ -1,0 +1,1 @@
+Make a note of anything you find as inaccurate or technically a backtrack on progress. Always commiting working code directly to GitHub through my w3m terminal on pixel 10
